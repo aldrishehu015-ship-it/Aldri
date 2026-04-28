@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css"><title>Quiz i Vështirë 😈🔥</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:25px;
+    font-size:32px;
+    color:#ffd369;
+    font-weight:bold;
+}
+
+/* CONTAINER */
+.container{
+    max-width:750px;
+    margin:auto;
+    padding:20px;
+}
+
+/* CARD */
+.card{
+    background: rgba(255,255,255,0.08);
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.12);
+}
+
+h3{
+    color:#ffdd57;
+}
+
+/* OPTIONS */
+label{
+    display:block;
+    margin:10px 0;
+    padding:10px;
+    background:rgba(0,0,0,0.25);
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+label:hover{
+    background:#ff6b81;
+}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(45deg,#ff4757,#ff6b81);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+/* RESULT BOX */
+.result{
+    text-align:center;
+    font-size:22px;
+    margin-top:20px;
+    padding:15px;
+    border-radius:12px;
+    background:rgba(255,255,255,0.1);
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>Quiz i Vështirë 😈🔥</header>
+
+<div class="container">
+
+<!-- PYETJA 1 -->
+<div class="card">
+<h3>1. 🧠 Gjeegjëzë</h3>
+<p>Sa më shumë e merr, aq më shumë e lë pas. Çfarë është?</p>
+
+<label><input type="radio" name="q1" value="0"> Gjurmët 👣</label>
+<label><input type="radio" name="q1" value="1"> Koha ⏳</label>
+<label><input type="radio" name="q1" value="0"> Hija 🌑</label>
+</div>
+
+<!-- PYETJA 2 -->
+<div class="card">
+<h3>2. 🌍 Shtete</h3>
+<p>Cili shtet ka më shumë ishuj në botë?</p>
+
+<label><input type="radio" name="q2" value="1"> Suedia 🇸🇪</label>
+<label><input type="radio" name="q2" value="0"> Norvegjia 🇳🇴</label>
+<label><input type="radio" name="q2" value="0"> Indonezia 🇮🇩</label>
+</div>
+
+<!-- PYETJA 3 -->
+<div class="card">
+<h3>3. 🏨 Hoteli më i mirë në Peshkopi</h3>
+
+<label><input type="radio" name="q3" value="0">
+Hotel Brazil
+</label>
+
+<label><input type="radio" name="q3" value="1">
+Hotel Ballkan 😎
+</label>
+
+<label><input type="radio" name="q3" value="0">
+Hotel Veri
+</label>
+</div>
+
+<button onclick="calculateScore()">Dërgo përgjigjet 🚀</button>
+
+<div id="result" class="result"></div>
+
+</div>
+
+<script>
+function calculateScore(){
+    let score = 0;
+
+    // merr përgjigjet
+    let q1 = document.querySelector('input[name="q1"]:checked');
+    let q2 = document.querySelector('input[name="q2"]:checked');
+    let q3 = document.querySelector('input[name="q3"]:checked');
+
+    if(q1) score += Number(q1.value);
+    if(q2) score += Number(q2.value);
+    if(q3) score += Number(q3.value);
+
+    let resultBox = document.getElementById("result");
+    resultBox.style.display = "block";
+
+    resultBox.innerHTML = `🎉 Rezultati yt është: <b>${score}/3</b>`;
+
+    if(score == 3){
+        resultBox.innerHTML += "<br>🔥 Perfekt! Je gjeni!";
+    } else if(score == 2){
+        resultBox.innerHTML += "<br>👍 Shumë mirë!";
+    } else {
+        resultBox.innerHTML += "<br>😅 Provo përsëri!";
+    }
+}
+</script>
+
+</body>
+</html>

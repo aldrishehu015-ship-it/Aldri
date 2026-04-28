@@ -1,0 +1,101 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+}
+
+/* TITULLI */
+header{
+    text-align:center;
+    padding:25px;
+    font-size:32px;
+    color:#ffd369;
+    font-weight:bold;
+    letter-spacing:1px;
+    text-shadow:0 0 10px rgba(255,211,105,0.4);
+}
+
+/* KUTIA KRYESORE */
+.container{
+    max-width:750px;
+    margin:auto;
+    padding:20px;
+}
+
+/* PYETJET */
+.card{
+    background: rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+    backdrop-filter: blur(8px);
+}
+
+/* ANIMACION KUR HOVER */
+.card:hover{
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.12);
+}
+
+/* PYETJET TITULL */
+h3{
+    color:#ffdd57;
+}
+
+/* OPSIONET */
+label{
+    display:block;
+    margin:10px 0;
+    padding:12px;
+    background:rgba(0,0,0,0.25);
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+/* HOVER OPSIONE */
+label:hover{
+    background:#ff6b81;
+    transform: scale(1.02);
+}
+
+/* RADIO BUTTON */
+input[type="radio"]{
+    margin-right:10px;
+    transform: scale(1.2);
+}
+
+/* BUTONI */
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background: linear-gradient(45deg,#ff4757,#ff6b81);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(255,71,87,0.4);
+}
+
+/* HOVER BUTTON */
+button:hover{
+    transform: scale(1.05);
+    background: linear-gradient(45deg,#ffa502,#ff4757);
+}
+
+/* REZULTATI */
+.result{
+    text-align:center;
+    margin-top:20px;
+    padding:15px;
+    border-radius:12px;
+    background:rgba(255,255,255,0.1);
+    font-size:22px;
+    display:none;
+}
